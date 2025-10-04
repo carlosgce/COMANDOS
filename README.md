@@ -1,1 +1,4 @@
 # COMANDOS
+bchbcbsa
+hdsasa
+hgfsjosdioj
